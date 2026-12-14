@@ -11140,7 +11140,7 @@
     "lib/approved-motion.mjs": "5416cc6f1781858a8522064dc21b91f8820eea07e136ee0df391bfd07b274371",
     "lib/approved-motion-codec.mjs": "15f16f30ce62939516b5c61ff0a13a195738ae467600f79468cbde4715d73e21",
     "lib/dsh-client-source.js": "3d524bf76810c52ff25e0209811350b7a99f6c0bfc27c9179dff9ba632b0de0b",
-    "lib/index.js": "f6e0a51b47032bc2e4e189b229b3afd745935bd1fdbdcca5b61eaa385f627a14",
+    "lib/index.js": "9a3a93ede6b2b7e506dfb1375cf96c2638b24855441c01d9b91185fdc52f7fd4",
     "tests/dsh-title-ui.mjs": "97ee5b08e7b1b147ceebfda2083823c33e9730d82f4bedf69f58098012046366",
     "tests/dsh-client.mjs": "03b8288fe1a90b7af227021a008cd52e79762f916ccc8f30f7649e6631a903a3",
     "tests/dsh-host.mjs": "124a7e0f7b8d6aec757e407a780e607525a8ae164403e91766b20a1ed3844838",
