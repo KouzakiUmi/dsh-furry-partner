@@ -5,6 +5,7 @@ await import("./dsh-bridge.mjs");
 await import("./dsh-session-following.mjs");
 await import("./dsh-companion.mjs");
 await import("./dsh-host.mjs");
+await import("./dsh-persona-order.mjs");
 await import("./dsh-client.mjs");
 await import("./dsh-scene-title.mjs");
 await import("./dsh-hires-render.mjs");
