@@ -5,6 +5,7 @@ const pkg = JSON.parse(readFileSync(new URL('package.json', root), 'utf8'));
 assert.equal(pkg.name, 'dsh-furry-partner');
 assert.ok(!pkg.pi);
 assert.equal(pkg.main, './lib/index.js');
+assert.equal(pkg.engines.dsh, '>=0.2.1-alpha.1', 'Host manifest must specify only the minimum Core version');
 assert.equal(pkg.dsh.bundle.patch, './cordis.patch.yml');
 const patch = readFileSync(new URL('cordis.patch.yml', root), 'utf8');
 assert.match(patch, /id:\s*dsh-furry-partner/);
