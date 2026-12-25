@@ -1,6 +1,6 @@
 {
   "name": "dsh-furry-partner",
-  "version": "2.5.1-preview.10",
+  "version": "2.5.1-preview.11",
   "description": "Umi / 呜咪 — an animated DeepSeek Harness companion with English/中文 UI.",
   "author": "KouzakiUmi",
   "license": "Apache-2.0",
@@ -20,7 +20,7 @@
   },
   "engines": {
     "node": ">=22.19.0",
-    "dsh": ">=0.2.1-alpha.1 <0.3.0"
+    "dsh": ">=0.2.1-alpha.1"
   },
   "main": "./lib/index.js",
   "exports": {
